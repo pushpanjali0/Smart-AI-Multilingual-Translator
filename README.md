@@ -53,7 +53,7 @@ BLEU and chrF metrics were used during experimentation to evaluate translation q
 
 # 📂 Project Structure
 
-SmartTranslatorProject
+smart-AI-MultiLingual-Translator
 
 app/  
 data/  
@@ -72,8 +72,6 @@ doc1.txt
 # 🛠 Installation
 
 Clone the repository
-
-git clone https://github.com/Mokshagna01/SmartTranslatorProject.git
 
 Move into project folder
 
@@ -108,15 +106,6 @@ Text summarization
 
 ---
 
-# 👨‍💻 Author
-
-Mokshagna Rajulapati
-
-AI / Machine Learning Enthusiast
-
-GitHub: https://github.com/Mokshagna01
-
----
 
 # ⭐ Project Goal
 
